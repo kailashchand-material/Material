@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmileCare+ Healthcare App</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f5fbfa;
+      color: #173b3f;
+    }
+
+    header {
+      background: #ffffff;
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: 800;
+      color: #0ea58a;
+    }
+
+    nav a {
+      margin-left: 22px;
+      text-decoration: none;
+      color: #173b3f;
+      font-weight: 700;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+      align-items: center;
+      padding: 60px 8%;
+    }
+
+    .hero h1 {
+      font-size: 52px;
+      line-height: 1.05;
+      margin-bottom: 18px;
+    }
+
+    .hero p {
+      font-size: 19px;
+      line-height: 1.6;
+      color: #587477;
+      margin-bottom: 28px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #0ea58a;
+      color: white;
+      padding: 15px 26px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 800;
+      box-shadow: 0 10px 24px rgba(14,165,138,0.25);
+    }
+
+    .hero-img, .card img {
+      width: 100%;
+      object-fit: cover;
+      display: block;
+      background: #e9fbf6;
+    }
+
+    .hero-img {
+      height: 430px;
+      border-radius: 30px;
+      box-shadow: 0 18px 45px rgba(0,0,0,0.13);
+    }
+
+    .cards {
+      padding: 20px 8% 70px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 10px 28px rgba(0,0,0,0.08);
+    }
+
+    .card img {
+      height: 240px;
+    }
+
+    .card-content {
+      padding: 22px;
+    }
+
+    .card h3 {
+      font-size: 22px;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: #60787b;
+      line-height: 1.5;
+    }
+
+    .stats {
+      margin: 0 8% 50px;
+      background: #173b3f;
+      color: white;
+      border-radius: 28px;
+      padding: 30px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      text-align: center;
+    }
+
+    .stats strong {
+      display: block;
+      font-size: 34px;
+      margin-bottom: 6px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      color: #60787b;
+    }
+
+    @media (max-width: 850px) {
+      .hero, .cards, .stats {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        font-size: 38px;
+      }
+
+      nav {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">SmileCare+</div>
+    <nav>
+      <a href="#">Doctors</a>
+      <a href="#">Services</a>
+      <a href="#">Appointments</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Healthcare that feels human</h1>
+        <p>
+          Meet caring doctors, book appointments, chat with your care team,
+          and manage your family health from one simple app.
+        </p>
+        <a class="btn" href="#">Book an Appointment</a>
+      </div>
+
+      <img
+        class="hero-img"
+        src="https://images.pexels.com/photos/7089401/pexels-photo-7089401.jpeg?auto=compress&cs=tinysrgb&w=1200"
+        onerror="this.onerror=null;this.src='data:image/svg+xml;charset=UTF-8,%0A%20%20%20%20%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20800%20520%27%3E%0A%20%20%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%20%20%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%270%25%27%20stop-color%3D%27%23dff8f2%27/%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%27100%25%27%20stop-color%3D%27%23ffffff%27/%3E%0A%20%20%20%20%20%20%20%20%3C/linearGradient%3E%0A%20%20%20%20%20%20%3C/defs%3E%0A%20%20%20%20%20%20%3Crect%20width%3D%27800%27%20height%3D%27520%27%20fill%3D%27url%28%23g%29%27/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx%3D%27400%27%20cy%3D%27180%27%20r%3D%2795%27%20fill%3D%27%23f2c7a5%27/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%27M300%20410c20-90%20180-90%20200%200v80H300z%27%20fill%3D%27%230ea58a%27/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx%3D%27365%27%20cy%3D%27170%27%20r%3D%2710%27%20fill%3D%27%23173b3f%27/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx%3D%27435%27%20cy%3D%27170%27%20r%3D%2710%27%20fill%3D%27%23173b3f%27/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%27M360%20220q40%2038%2080%200%27%20stroke%3D%27%23173b3f%27%20stroke-width%3D%2712%27%20fill%3D%27none%27%20stroke-linecap%3D%27round%27/%3E%0A%20%20%20%20%20%20%3Ctext%20x%3D%27400%27%20y%3D%2775%27%20text-anchor%3D%27middle%27%20font-size%3D%2742%27%20font-family%3D%27Arial%27%20fill%3D%27%23173b3f%27%3ESmiling%20people%3C/text%3E%0A%20%20%20%20%20%20%3Ctext%20x%3D%27400%27%20y%3D%27475%27%20text-anchor%3D%27middle%27%20font-size%3D%2734%27%20font-family%3D%27Arial%27%20font-weight%3D%27700%27%20fill%3D%27%23173b3f%27%3EHealthcare%20Team%3C/text%3E%0A%20%20%20%20%3C/svg%3E%0A%20%20%20%20'"
+        alt="Smiling healthcare professionals"
+      />
+    </section>
+
+    <section class="stats">
+      <div><strong>24/7</strong><span>Care support</span></div>
+      <div><strong>500+</strong><span>Trusted doctors</span></div>
+      <div><strong>98%</strong><span>Happy patients</span></div>
+    </section>
+
+    <section class="cards">
+      <article class="card">
+        <img
+          src="https://images.pexels.com/photos/5215024/pexels-photo-5215024.jpeg?auto=compress&cs=tinysrgb&w=900"
+          onerror="this.onerror=null;this.src='data:image/svg+xml;charset=UTF-8,%0A%20%20%20%20%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20800%20520%27%3E%0A%20%20%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%20%20%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%270%25%27%20stop-color%3D%27%23e9fbf6%27/%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%27100%25%27%20stop-color%3D%27%23ffffff%27/%3E%0A%20%20%20%20%20%20%20%20%3C/linearGradient%3E%0A%20%20%20%20%20%20%3C/defs%3E%0A%20%20%20%20%20%20%3Crect%20width%3D%27800%27%20height%3D%27520%27%20fill%3D%27url%28%23g%29%27/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx%3D%27400%27%20cy%3D%27180%27%20r%3D%2795%27%20fill%3D%27%23f2c7a5%27/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%27M300%20410c20-90%20180-90%20200%200v80H300z%27%20fill%3D%27%230ea58a%27/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx%3D%27365%27%20cy%3D%27170%27%20r%3D%2710%27%20fill%3D%27%23173b3f%27/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx%3D%27435%27%20cy%3D%27170%27%20r%3D%2710%27%20fill%3D%27%23173b3f%27/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%27M360%20220q40%2038%2080%200%27%20stroke%3D%27%23173b3f%27%20stroke-width%3D%2712%27%20fill%3D%27none%27%20stroke-linecap%3D%27round%27/%3E%0A%20%20%20%20%20%20%3Ctext%20x%3D%27400%27%20y%3D%2775%27%20text-anchor%3D%27middle%27%20font-size%3D%2742%27%20font-family%3D%27Arial%27%20fill%3D%27%23173b3f%27%3ESmiling%20doctor%3C/text%3E%0A%20%20%20%20%20%20%3Ctext%20x%3D%27400%27%20y%3D%27475%27%20text-anchor%3D%27middle%27%20font-size%3D%2734%27%20font-family%3D%27Arial%27%20font-weight%3D%27700%27%20fill%3D%27%23173b3f%27%3EDoctor%3C/text%3E%0A%20%20%20%20%3C/svg%3E%0A%20%20%20%20'"
+          alt="Smiling doctor"
+        />
+        <div class="card-content">
+          <h3>Expert Doctors</h3>
+          <p>Connect with trusted healthcare professionals for friendly, reliable care.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img
+          src="https://images.pexels.com/photos/7088530/pexels-photo-7088530.jpeg?auto=compress&cs=tinysrgb&w=900"
+          onerror="this.onerror=null;this.src='data:image/svg+xml;charset=UTF-8,%0A%20%20%20%20%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20800%20520%27%3E%0A%20%20%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%20%20%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%270%25%27%20stop-color%3D%27%23e9fbf6%27/%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%27100%25%27%20stop-color%3D%27%23ffffff%27/%3E%0A%20%20%20%20%20%20%20%20%3C/linearGradient%3E%0A%20%20%20%20%20%20%3C/defs%3E%0A%20%20%20%20%20%20%3Crect%20width%3D%27800%27%20height%3D%27520%27%20fill%3D%27url%28%23g%29%27/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx%3D%27400%27%20cy%3D%27180%27%20r%3D%2795%27%20fill%3D%27%23f2c7a5%27/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%27M300%20410c20-90%20180-90%20200%200v80H300z%27%20fill%3D%27%230ea58a%27/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx%3D%27365%27%20cy%3D%27170%27%20r%3D%2710%27%20fill%3D%27%23173b3f%27/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx%3D%27435%27%20cy%3D%27170%27%20r%3D%2710%27%20fill%3D%27%23173b3f%27/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%27M360%20220q40%2038%2080%200%27%20stroke%3D%27%23173b3f%27%20stroke-width%3D%2712%27%20fill%3D%27none%27%20stroke-linecap%3D%27round%27/%3E%0A%20%20%20%20%20%20%3Ctext%20x%3D%27400%27%20y%3D%2775%27%20text-anchor%3D%27middle%27%20font-size%3D%2742%27%20font-family%3D%27Arial%27%20fill%3D%27%23173b3f%27%3EHappy%20patient%3C/text%3E%0A%20%20%20%20%20%20%3Ctext%20x%3D%27400%27%20y%3D%27475%27%20text-anchor%3D%27middle%27%20font-size%3D%2734%27%20font-family%3D%27Arial%27%20font-weight%3D%27700%27%20fill%3D%27%23173b3f%27%3EPatient%3C/text%3E%0A%20%20%20%20%3C/svg%3E%0A%20%20%20%20'"
+          alt="Happy patient"
+        />
+        <div class="card-content">
+          <h3>Happy Patients</h3>
+          <p>Simple appointments, clear guidance, and care that puts people first.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img
+          src="https://images.pexels.com/photos/6129507/pexels-photo-6129507.jpeg?auto=compress&cs=tinysrgb&w=900"
+          onerror="this.onerror=null;this.src='data:image/svg+xml;charset=UTF-8,%0A%20%20%20%20%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20800%20520%27%3E%0A%20%20%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%20%20%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%270%25%27%20stop-color%3D%27%23e9fbf6%27/%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%27100%25%27%20stop-color%3D%27%23ffffff%27/%3E%0A%20%20%20%20%20%20%20%20%3C/linearGradient%3E%0A%20%20%20%20%20%20%3C/defs%3E%0A%20%20%20%20%20%20%3Crect%20width%3D%27800%27%20height%3D%27520%27%20fill%3D%27url%28%23g%29%27/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx%3D%27400%27%20cy%3D%27180%27%20r%3D%2795%27%20fill%3D%27%23f2c7a5%27/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%27M300%20410c20-90%20180-90%20200%200v80H300z%27%20fill%3D%27%230ea58a%27/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx%3D%27365%27%20cy%3D%27170%27%20r%3D%2710%27%20fill%3D%27%23173b3f%27/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx%3D%27435%27%20cy%3D%27170%27%20r%3D%2710%27%20fill%3D%27%23173b3f%27/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%27M360%20220q40%2038%2080%200%27%20stroke%3D%27%23173b3f%27%20stroke-width%3D%2712%27%20fill%3D%27none%27%20stroke-linecap%3D%27round%27/%3E%0A%20%20%20%20%20%20%3Ctext%20x%3D%27400%27%20y%3D%2775%27%20text-anchor%3D%27middle%27%20font-size%3D%2742%27%20font-family%3D%27Arial%27%20fill%3D%27%23173b3f%27%3EFriendly%20care%3C/text%3E%0A%20%20%20%20%20%20%3Ctext%20x%3D%27400%27%20y%3D%27475%27%20text-anchor%3D%27middle%27%20font-size%3D%2734%27%20font-family%3D%27Arial%27%20font-weight%3D%27700%27%20fill%3D%27%23173b3f%27%3ECare%20Team%3C/text%3E%0A%20%20%20%20%3C/svg%3E%0A%20%20%20%20'"
+          alt="Healthcare team"
+        />
+        <div class="card-content">
+          <h3>Care Team</h3>
+          <p>Doctors, nurses, and support staff working together for your health.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 SmileCare+ — Caring with a smile
+  </footer>
+</body>
+</html>
